@@ -4,7 +4,7 @@
 ### First step:
 首先我們先建一個contract，有點像是在java裡面使用class的感覺，也是可以藉由其他class去呼叫它<br/>
 ```
-pragma solidity ^0.4.24; <font color="red">//定義了solidity的版本</font>
+pragma solidity ^0.4.24; //定義了solidity的版本
 
 contract transaction{ //一個名為transaction的合約
     
