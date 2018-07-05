@@ -48,11 +48,9 @@ function sendMoney(address destination) public payable{
 ```
 event sendEvent(address from , address to , uint sendValue);
 ```
-在這個event當中，我們儲存了來源端、目的端、傳的數值，當然你可以自己加一些紀錄檔，像是時戳...等<br />
-
-另一方面如果我們要存數值進到這個event 裡面就要使用emit的函式<br />
+在這個event當中，我們儲存了來源端、目的端、傳的數值，當然你可以自己加一些紀錄檔，像是時戳...等<br /><br />
 ```
-emit sendEvent(msg.sender , destination , msg.value);
+sendEvent(msg.sender , destination , msg.value);
 ```
 如果想要看event裡面存了哪些數據，也可以使用event.watch()的方式去查看
 最終的程式就放在github的[Repository](https://github.com/twilighthook/Solidity-/blob/master/1.%20easyTran)裡面，想練習操作的人可以試看看XD
