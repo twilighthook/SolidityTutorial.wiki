@@ -1,4 +1,4 @@
-[Remix編輯器](https://remix.ethereum.org/)<br/>
+你需要的編輯器，[Remix編輯器](https://remix.ethereum.org/)<br/>
 一開始我們先用一個基礎的例子介紹在一筆最簡單的交易中可能會需要的code<br/><br/>
 
 ### First step:
@@ -11,7 +11,7 @@ contract transaction{ //一個名為transaction的合約
 }
 ```
 <br/>
-在contract裡面我們可以新增像是像是一般class有的物件，至於哪些物件可以看solidity官方的 [type介紹](https://solidity.readthedocs.io/en/v0.3.1/types.html#types)<br/>
+在contract裡面我們可以新增像是像是一般class有的物件，至於哪些物件可以看solidity官方的 [type介紹](https://solidity.readthedocs.io/en/v0.3.1/types.html#types) <br/>
 (不看應該也不會這篇教程的完整性)，變數介紹這方面有空再詳談<br/>
 看完介紹或我們就直接來實作contract裡面的內容吧！<br/><br/>
 
