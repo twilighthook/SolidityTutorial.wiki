@@ -9,7 +9,7 @@ contract transaction{ //一個名為transaction的合約
 }
 ```
 <br/>
-在contract裡面我們可以新增像是像是一般class有的物件，至於哪些物件可以看solidity官方的 [變數介紹](https://github.com/ethereum/solidity/blob/v0.4.24/docs/types.rst)，這方面有空再詳談<br/>
+在contract裡面我們可以新增像是像是一般class有的物件，至於哪些物件可以看solidity官方的 [變數介紹] (https://github.com/ethereum/solidity/blob/v0.4.24/docs/types.rst)，這方面有空再詳談<br/>
 看完介紹或我們就直接來實作contract裡面的內容吧！<br/><br/>
 
 既然說要做一筆交易的動作，我們最先想到的就是需要一個function來實作<br/>
