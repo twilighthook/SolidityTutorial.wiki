@@ -55,4 +55,4 @@ event sendEvent(address from , address to , uint sendValue);
 emit sendEvent(msg.sender , destination , msg.value);
 ```
 如果想要看event裡面存了哪些數據，也可以使用event.watch()的方式去查看
-最終的程式就放在github的[Repository](https://github.com/twilighthook/Solidity/blob/master/easyTran.sol)裡面，想練習操作的人可以試看看XD
+最終的程式就放在github的[Repository](https://github.com/twilighthook/Solidity-/blob/master/1.%20easyTran)裡面，想練習操作的人可以試看看XD
