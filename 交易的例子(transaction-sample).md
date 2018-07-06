@@ -33,6 +33,7 @@ function sendMoney(address destination) public payable{
 這就算是一個最簡單的交易式了，但還不夠嚴謹，為此我們必須在寄件者發出此msg之前檢查它是否有足夠的餘額可以寄出<br />
 為此我們需要一個判斷式子，在solidity中有個很好用的方法require()<br />
 require()的用法就是當()內的判斷式回傳true的時候，就會繼續做函式裡面的動作，反之則拋出Exception，並且停止交易<br />
+這函式也是我很喜歡這個語言的原因，好用且簡單明瞭，另外有一個跟他很類似的是modifier，也不錯用<br />
 
 ```
 function sendMoney(address destination) public payable{ 
